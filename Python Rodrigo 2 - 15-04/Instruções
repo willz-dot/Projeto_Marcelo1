@@ -1,0 +1,61 @@
+
+import customtkinter as ctk 
+
+Importa a biblioteca com apelido 'ctk' 
+
+ctk.set_appearance_mode() 
+
+Define o tema: 'dark', 'light' ou 'system' 
+
+ctk.CTk() 
+
+Cria a janela principal 
+
+CTkLabel() 
+
+Texto fixo na janela — não é digitável 
+
+CTkEntry() 
+
+Campo de digitação — o usuário escreve aqui 
+
+CTkButton() 
+
+Botão clicável — executa uma função via command= 
+
+CTkFrame() 
+
+Agrupa outros widgets — organiza o layout 
+
+CTkTabview() 
+
+Cria abas clicáveis para organizar seções 
+
+CTkTextbox() 
+
+Área de texto com scroll — para exibir listas 
+
+.pack() 
+
+Coloca o widget na janela — obrigatório! 
+
+.get() 
+
+Lê o texto digitado em um Entry 
+
+.delete(0, ctk.END) 
+
+Apaga o conteúdo de um Entry ou Textbox 
+
+.insert("1.0", texto) 
+
+Insere texto em um CTkTextbox 
+
+.configure() 
+
+Atualiza propriedades de um widget já criado 
+
+app.mainloop() 
+
+SEMPRE a última linha — mantém a janela aberta 
+
